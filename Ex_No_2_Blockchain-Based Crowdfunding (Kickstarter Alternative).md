@@ -75,5 +75,9 @@ Teaches decentralized fundraising.
 
 
 Avoids fraud by ensuring funds are only transferred if the goal is met.
+# OUTPUT:
+<img width="1522" height="747" alt="image" src="https://github.com/user-attachments/assets/1c1c6753-a598-4045-9590-16e997d4f04c" />
+
+<img width="1525" height="752" alt="image" src="https://github.com/user-attachments/assets/5d65ab61-86f3-4209-8228-8e7949c4c5f8" />
 
 # RESULT: 
